@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KKK.StartPage"
+             Title="Dane Użytkownika">
+    <VerticalStackLayout Spacing="15" Padding="30">
+        <Label Text="Podaj Swoje dane: " FontSize="Title"/>
+        <Entry x:Name="NameEntry" Placeholder="Imie"/>
+        <Entry x:Name="AgeEntry" Placeholder="Wiek" Keyboard="Numeric"/>
+        <Button Text="Wyświetl Kartę" Clicked="DisplayCardButton_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>
